@@ -1,5 +1,7 @@
 package com.example.tuan3
 
+import ScreenCol100
+import ScreenLz100
 import android.annotation.SuppressLint
 import android.os.Bundle
 import androidx.activity.ComponentActivity
@@ -25,6 +27,10 @@ class MainActivity : ComponentActivity() {
                 composable (Routes.ScreenRow){ ScreenRow(onBack = { navController.popBackStack() })}
                 composable (Routes.ScreenTextField){ ScreenTextField(onBack = { navController.popBackStack() })}
                 composable (Routes.ScreenPassword){ ScreenPassword(onBack = { navController.popBackStack() })}
+                composable (Routes.ScreenLz100){ ScreenLz100(navController,onBack = { navController.popBackStack() })}
+                composable ( Routes.ScreenUICol){ ScreenUICol(navController,onBack = { navController.popBackStack() })}
+                composable (Routes.ScreenTextlz){ ScreenTextlz(navController,onBack = { navController.popBackStack() })}
+                composable (Routes.ScreenCol100){ ScreenCol100(navController,onBack = { navController.popBackStack() })}
             })
         }
     }

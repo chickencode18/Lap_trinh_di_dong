@@ -64,7 +64,7 @@ fun ScreenM(navController: NavController){
         Spacer(Modifier.height(24.dp))
 
         Button(
-            onClick = { navController.navigate(Routes.screenUI) },
+            onClick = { navController.navigate(Routes.ScreenUICol) },
             modifier = Modifier
                 .fillMaxWidth()
                 .height(56.dp),

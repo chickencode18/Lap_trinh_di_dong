@@ -9,5 +9,10 @@ object Routes {
     val ScreenRow = "screen_row"
     val ScreenTextField = "screen_textfield"
     val ScreenPassword = "screen_password"
+    val ScreenLz100 = "screen_lz100"
+    val ScreenUICol = "screen_uicol"
+    val ScreenTextlz = "screen_textlz"
+    val ScreenCol100 = "screen_col100"
+
 
 }
