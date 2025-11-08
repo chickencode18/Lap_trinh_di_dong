@@ -47,7 +47,7 @@ class MainActivity : ComponentActivity() {
             NavHost(navController = nav, startDestination = start) {
                 composable("login") {
                     LoginScreen(onSignedIn = {
-                        nav.navigate("profile") {
+                        nav.navigate("smarttasks_home") {
                             popUpTo("login") { inclusive = true }
                         }
                     })
@@ -59,6 +59,21 @@ class MainActivity : ComponentActivity() {
                             popUpTo(0) { inclusive = true }
                         }
                     })
+                }
+                composable("smarttasks_home") {
+                    com.example.th1.smarttasks.ui.home.HomeScreen(
+                        onOpen = { id -> nav.navigate("smarttasks_detail/$id") }
+                    )
+                }
+
+                // 3) SmartTasks – Detail
+                composable("smarttasks_detail/{id}") { backStack ->
+                    val id = backStack.arguments?.getString("id") ?: return@composable
+                    com.example.th1.smarttasks.ui.detail.DetailScreen(
+                        taskId = id,
+                        onBack = { nav.popBackStack() },
+                        onDeleted = { nav.popBackStack() }   // xóa xong quay về List
+                    )
                 }
             }
         }

@@ -73,9 +73,8 @@ fun MainActivityContent() {
     val celsius = remember { mutableStateOf(0) }      // giá trị đã xác thực
     val newCelsius = remember { mutableStateOf("") }  // chuỗi người dùng đang gõ
 
-    // Đổi màu NGAY KHI GÕ nếu hợp lệ; muốn chỉ đổi sau Convert -> dùng celsius.value
     //val tempForTheme = newCelsius.value.toIntOrNull() ?: celsius.value
-    val tempForTheme = celsius.value  // <-- bật dòng này nếu chỉ muốn đổi sau Convert
+    val tempForTheme = celsius.value
 
     MaterialTheme(colorScheme = colorSchemeForTemp(tempForTheme)) {
         Surface(
